@@ -5,7 +5,7 @@ package Assessment;
  * Department : Cse 
  * date:18/2/26
  * program: Given a start number and end number, you need to display the numbers inclusive but 
-“ding” for every 5th number and “dong” for every 10th number..    */
+“ding” for every 5th number and “dong” for every 10th number*/
 
 import java.util.Scanner;
 
